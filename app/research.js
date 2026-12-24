@@ -42,7 +42,7 @@ async function read(source, query, signal, request) {
     redirect: "error",
     credentials: "omit",
     headers: {
-      "User-Agent": "skydiveDesktop/0.9 (https://github.com/AryaBandhu/skydive)",
+      "User-Agent": "skydiveDesktop/0.9 (https://github.com/A-li254/skydive)",
     },
   });
   if (!res.ok) throw Error("Source unavailable");

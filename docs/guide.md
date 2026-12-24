@@ -67,7 +67,7 @@ Read [Analytics](../ANALYTICS.md) for the list of events and [Security](../SECUR
 You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
-git clone https://github.com/AryaBandhu/skydive.git
+git clone https://github.com/A-li254/skydive.git
 cd skydive
 npm ci
 npm start            # run skydive in development

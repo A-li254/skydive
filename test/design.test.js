@@ -198,7 +198,7 @@ test("skydive README uses the local animated demo and skydive release downloads"
   ])
     assert.ok(
       page.includes(
-        "https://github.com/AryaBandhu/skydive/releases/latest/download/" +
+        "https://github.com/A-li254/skydive/releases/latest/download/" +
           download,
       ),
     );

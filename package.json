@@ -47,7 +47,7 @@
     "npmRebuild": false,
     "publish": {
       "provider": "github",
-      "owner": "AryaBandhu",
+      "owner": "A-li254",
       "repo": "skydive",
       "releaseType": "release"
     },
@@ -151,11 +151,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AryaBandhu/skydive.git"
+    "url": "git+https://github.com/A-li254/skydive.git"
   },
-  "homepage": "https://github.com/AryaBandhu/skydive",
+  "homepage": "https://github.com/A-li254/skydive",
   "bugs": {
-    "url": "https://github.com/AryaBandhu/skydive/issues"
   },
   "engines": {
     "node": ">=22.13.0"

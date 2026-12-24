@@ -7,8 +7,8 @@
 Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 
 [![skydive v0.9.3 release notes](https://img.shields.io/badge/release-v0.9.3-5365bc?style=flat-square)](releases/v0.9.3.md)
-[![Release downloads](https://img.shields.io/github/downloads/AryaBandhu/skydive/total?style=flat-square&color=245bb7)](https://github.com/AryaBandhu/skydive/releases)
-[![GitHub stars](https://img.shields.io/github/stars/AryaBandhu/skydive?style=flat-square&color=19786c)](https://github.com/AryaBandhu/skydive/stargazers)
+[![Release downloads](https://img.shields.io/github/downloads/A-li254/skydive/total?style=flat-square&color=245bb7)](https://github.com/A-li254/skydive/releases)
+[![GitHub stars](https://img.shields.io/github/stars/A-li254/skydive?style=flat-square&color=19786c)](https://github.com/A-li254/skydive/stargazers)
 [![Windows and macOS](https://img.shields.io/badge/OS-Windows%20%2B%20macOS-0e7490?style=flat-square)](#download)
 [![MIT license](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
@@ -20,10 +20,10 @@ Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 
 ## Download
 
-[![Download skydive for Windows](https://img.shields.io/badge/Download-Windows-125bcb?style=for-the-badge)](https://github.com/AryaBandhu/skydive/releases/latest/download/skydive-Windows-Setup.exe)
-[![Download skydive for Mac](https://img.shields.io/badge/Download-Mac%20%C2%B7%20Apple%20silicon-282d40?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AryaBandhu/skydive/releases/latest/download/skydive-Mac-AppleSilicon.dmg)
+[![Download skydive for Windows](https://img.shields.io/badge/Download-Windows-125bcb?style=for-the-badge)](https://github.com/A-li254/skydive/releases/latest/download/skydive-Windows-Setup.exe)
+[![Download skydive for Mac](https://img.shields.io/badge/Download-Mac%20%C2%B7%20Apple%20silicon-282d40?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/A-li254/skydive/releases/latest/download/skydive-Mac-AppleSilicon.dmg)
 
-[Windows portable ZIP](https://github.com/AryaBandhu/skydive/releases/latest/download/skydive-Windows-Portable.zip) · [All releases](https://github.com/AryaBandhu/skydive/releases) · [Installation & permissions](docs/guide.md#first-launch)
+[Windows portable ZIP](https://github.com/A-li254/skydive/releases/latest/download/skydive-Windows-Portable.zip) · [All releases](https://github.com/A-li254/skydive/releases) · [Installation & permissions](docs/guide.md#first-launch)
 
 <sub>Latest published build · Windows 10/11 x64 (unsigned) · Apple silicon Mac (not notarized)</sub>
 
@@ -40,7 +40,7 @@ Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 ## GitHub stars
 
 <div align="center">
-  <a href="https://github.com/AryaBandhu/skydive/stargazers"><img src="media/skydive-stars.svg" width="840" alt="skydive reached 307 GitHub stars between 17 and 20 December 2026" /></a>
+  <a href="https://github.com/A-li254/skydive/stargazers"><img src="media/skydive-stars.svg" width="840" alt="skydive reached 307 GitHub stars between 17 and 20 December 2026" /></a>
 </div>
 
 ## Set up skydive
@@ -82,7 +82,7 @@ On Mac, use the microphone or type on [Home](media/dashboard-dark.png). [More sc
 You need [Node.js 22.13+](https://nodejs.org/) and Git.
 
 ```bash
-git clone https://github.com/AryaBandhu/skydive.git
+git clone https://github.com/A-li254/skydive.git
 cd skydive
 npm ci
 npm start                    # run skydive in development
@@ -90,11 +90,11 @@ npm test                     # run the tests
 npx electron-builder --win   # build the Windows installer into dist/
 ```
 
-See [Testing skydive](https://github.com/AryaBandhu/skydive/blob/main/TESTING.md) for the test data and desktop checks. Build the Mac app on macOS with `npx electron-builder --mac`. Pushing a version tag such as `v0.9.3` starts the [Windows and Mac release workflow](https://github.com/AryaBandhu/skydive/blob/main/.github/workflows/release.yml).
+[Testing skydive](https://github.com/A-li254/skydive/blob/master/TESTING.md) for the test data and desktop checks. Build the Mac app on macOS with `npx electron-builder --mac`. Pushing a version tag such as `v0.9.3` starts the [Windows and Mac release workflow](https://github.com/A-li254/skydive/blob/master/.github/workflows/release.yml).
 
 <div align="center">
 
-[![Download latest release](https://img.shields.io/badge/Download%20skydive-Latest%20release-19786c?style=for-the-badge)](https://github.com/AryaBandhu/skydive/releases/latest)
+[![Download latest release](https://img.shields.io/badge/Download%20skydive-Latest%20release-19786c?style=for-the-badge)](https://github.com/A-li254/skydive/releases/latest)
 
 </div>
 
@@ -106,6 +106,6 @@ See [Testing skydive](https://github.com/AryaBandhu/skydive/blob/main/TESTING.md
 
 Follow us on Instagram: [**@aru_code**](https://www.instagram.com/aru_code/) · [**@yashudeveloper**](https://www.instagram.com/yashudeveloper/)
 
-<sub>Released under the [MIT License](https://github.com/AryaBandhu/skydive/blob/main/LICENSE).</sub>
+<sub>Released under the [MIT License](https://github.com/A-li254/skydive/blob/master/LICENSE).</sub>
 
 </div>
